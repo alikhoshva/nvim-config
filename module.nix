@@ -105,7 +105,7 @@ inputs:
     # note we didn't have to specify the `lze` specs name, because it was a top level spec
     extraPackages = with pkgs; [
       lazygit
-      inputs.tree-sitter.packages.${pkgs.stdenv.hostPlatform.system}.default
+      tree-sitter
       # --- Fix for nvim-treesitter ---
       gcc # Required by treesitter to compile grammars on the fly
 

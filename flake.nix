@@ -4,7 +4,6 @@
   inputs.wrappers.url = "github:BirdeeHub/nix-wrapper-modules";
   inputs.wrappers.inputs.nixpkgs.follows = "nixpkgs";
 
-  inputs.tree-sitter.url = "github:tree-sitter/tree-sitter";
   # Demo on fetching plugins from outside nixpkgs
   inputs.plugins-lze = {
     url = "github:BirdeeHub/lze";
