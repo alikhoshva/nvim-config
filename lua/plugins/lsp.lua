@@ -162,13 +162,13 @@ return {
 				},
 				format_on_save = {
 					timeout_ms = 1000,
-					lsp_format = true,
+					lsp_format = "fallback",
 				},
 			})
 
 			vim.keymap.set({ "n", "v" }, "<leader>FF", function()
 				conform.format({
-					lsp_fallback = true,
+					lsp_format = "fallback",
 					async = false,
 					timeout_ms = 1000,
 				})

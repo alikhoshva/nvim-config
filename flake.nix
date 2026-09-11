@@ -9,17 +9,9 @@
     url = "github:BirdeeHub/lze";
     flake = false;
   };
-  # These 2 are already in nixpkgs, however this ensures you always fetch the most up to date version!
+  # This ensures you always fetch the most up to date version!
   inputs.plugins-lzextras = {
     url = "github:BirdeeHub/lzextras";
-    flake = false;
-  };
-  inputs.plugins-yazi = {
-    url = "github:mikavilpas/yazi.nvim";
-    flake = false;
-  };
-  inputs.plugins-plenary = {
-    url = "github:nvim-lua/plenary.nvim";
     flake = false;
   };
   outputs = { self, nixpkgs, wrappers, ... }@inputs:

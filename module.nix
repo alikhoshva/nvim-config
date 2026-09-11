@@ -154,8 +154,7 @@ inputs:
       nvim-dap
       nvim-dap-view
 
-      #yazi-nvim # Add this (or the name generated from your inputs)
-      plenary-nvim # Add the dependency
+      plenary-nvim
       nvim-treesitter-textobjects
       # treesitter + grammars
       nvim-treesitter.withAllGrammars
